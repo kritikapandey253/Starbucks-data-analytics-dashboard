@@ -4,7 +4,22 @@ An interactive Power BI report that explores the **Starbucks beverage nutrition 
 
 ---
 
-## 🖼️ Dashboard Preview
+## Table of Contents
+
+- [Preview](#preview)
+- [Project Overview](#project-overview)
+- [Data Model](#data-model)
+- [Report Design](#report-design)
+- [Questions the Dashboard Answers](#questions-the-dashboard-answers)
+- [Typical Insights](#typical-insights)
+- [File Structure](#file-structure)
+- [License](#license)
+- [What This Project Demonstrates](#what-this-project-demonstrates)
+- [Limitations](#limitations)
+
+---
+
+## Preview
 
 ![Starbucks Power BI Dashboard](starbucks.png)
 
@@ -12,7 +27,7 @@ An interactive Power BI report that explores the **Starbucks beverage nutrition 
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 | Item | Detail |
 |---|---|
@@ -24,7 +39,7 @@ An interactive Power BI report that explores the **Starbucks beverage nutrition 
 
 ---
 
-## 🗂️ Data Model
+## Data Model
 
 Three tables, modelled in a simple star-style layout:
 
@@ -53,7 +68,7 @@ Three tables, modelled in a simple star-style layout:
 
 ---
 
-## 📊 Report Design
+## Report Design
 
 Visuals used across the two pages:
 
@@ -67,7 +82,7 @@ Visuals used across the two pages:
 
 ---
 
-## ❓ Questions the Dashboard Answers
+## Questions the Dashboard Answers
 
 1. Which beverage categories are the highest in calories and sugar?
 2. How does caffeine change with preparation type and size?
@@ -77,7 +92,7 @@ Visuals used across the two pages:
 
 ---
 
-## 🔎 Typical Insights
+## Typical Insights
 
 - Frappuccino Blended Coffee variants sit at the top of the calorie and sugar range; **Frappuccino Light** variants cut that sharply.
 - **Classic Espresso** drinks stay lowest in calories while carrying the strongest caffeine per serving.
@@ -86,9 +101,7 @@ Visuals used across the two pages:
 
 ---
 
-
-
-## 📁 File Structure
+## File Structure
 
 ```
 StarbucksAnalysis/
@@ -107,12 +120,29 @@ StarbucksAnalysis/
 
 ---
 
-## 🛠️ Skills Demonstrated
+## License
+
+Educational / portfolio use. Starbucks name, logo and nutrition data belong to their respective owners.
+
+---
+
+## What This Project Demonstrates
 
 Data modelling · DAX measures · Report design & UX · Custom theming · Interactive filtering · Data storytelling
 
 ---
 
-## 📄 License
+## Limitations
 
-Educational / portfolio use. Starbucks name, logo and nutrition data belong to their respective owners.
+- A portfolio project on a beverage nutrition dataset
+- Opening the report needs Power BI Desktop
+- KPI values in the screenshot reflect the filters selected at that moment
+
+---
+
+## Contact & Profile
+
+**Kritika Pandey**  
+Email: [kritika.pandey253@gmail.com](mailto:kritika.pandey253@gmail.com)  
+LinkedIn: https://www.linkedin.com/in/kritika-pandey-25b387420  
+Portfolio: https://kritikapandey253.github.io/portfolio-hr-analytic/
