@@ -1,5 +1,7 @@
 # ☕ Starbucks Beverage Analysis — Power BI Dashboard
 
+**[▶ Open the live dashboard](https://kritikapandey253.github.io/Starbucks-data-analytics-dashboard/)**
+
 An interactive Power BI report that explores the **Starbucks beverage nutrition dataset** — calories, caffeine, sugar and protein across beverage categories and preparation types.
 
 ---
